@@ -10,12 +10,43 @@ export default function ServicesSection(): React.JSX.Element {
     <div id="services" data-section="services">
         <SectionErrorBoundary name="services">
               <FeaturesTaggedCards
-        tag="Strategic Services"
-        title="Commercial Finance & Growth Solutions"
-        description="Commercial financial engineering, debt and equity structuring, deal support, and strategic margin optimization for ambitious companies."
-        items={[{"imageSrc":"http://img.b2bpic.net/free-photo/empty-medical-cabinet-private-clinic-with-laptop-diagnostics_482257-122738.jpg","tag":"Capital Structuring","description":"Debt & equity capital raising, banking relationships, credit structuring, and growth financing.","primaryButton":{"href":"#contact","text":"Learn More"},"title":"Commercial Funding & Debt Advisory"},{"tag":"Performance","description":"Working capital optimization, gross margin enhancement, cash conversion, and profitability engineering.","imageSrc":"http://img.b2bpic.net/free-photo/business-manager-thinking-ideas-increase-company-profits-while-looking-charts-screens_482257-136320.jpg","title":"Commercial Strategy & Working Capital","primaryButton":{"href":"#contact","text":"Learn More"}},{"title":"Mergers, Acquisitions & Deal Strategy","description":"Commercial due diligence, transaction strategy, post-merger integration, and valuation modeling.","tag":"M&A & Expansion","imageSrc":"http://img.b2bpic.net/free-photo/african-american-financial-consultant-writing-reports-while-having-meeting-with-clients-office_637285-898.jpg","primaryButton":{"href":"#contact","text":"Learn More"}}]}
-        textAnimation="fade"
-      />
+          tag="Core Expertise"
+          title="Comprehensive Financial Solutions"
+          description="Our suite of consultancy services ensures your financial house is in order and primed for scalability."
+          items={[
+            {
+              tag: "Strategy",
+              title: "Strategic Roadmap Planning",
+              description: "Long-term fiscal planning designed for scalable revenue targets.",
+              primaryButton: {
+                text: "Learn More",
+                href: "#",
+              },
+              imageSrc: "http://img.b2bpic.net/free-photo/empty-medical-cabinet-private-clinic-with-laptop-diagnostics_482257-122738.jpg",
+            },
+            {
+              tag: "Compliance",
+              title: "Cash Flow Management",
+              description: "Optimized cash flow forecasting and liquidity management solutions.",
+              primaryButton: {
+                text: "Learn More",
+                href: "#",
+              },
+              imageSrc: "http://img.b2bpic.net/free-photo/business-manager-thinking-ideas-increase-company-profits-while-looking-charts-screens_482257-136320.jpg",
+            },
+            {
+              tag: "Scaling",
+              title: "Capital Raising Strategy",
+              description: "Preparing your business for venture capital or debt financing rounds.",
+              primaryButton: {
+                text: "Learn More",
+                href: "#",
+              },
+              imageSrc: "http://img.b2bpic.net/free-photo/african-american-financial-consultant-writing-reports-while-having-meeting-with-clients-office_637285-898.jpg",
+            },
+          ]}
+          textAnimation="fade"
+        />
         </SectionErrorBoundary>
       </div>
   );
