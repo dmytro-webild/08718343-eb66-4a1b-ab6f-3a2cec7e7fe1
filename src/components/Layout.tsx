@@ -42,7 +42,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFullscreenStatic
-      logo={(<img src="https://storage.googleapis.com/webild/users/user_3Hlg2AmCmzM64T3pulW3YEHohEd/uploaded-1786448801800-48twuy5r.jpg" alt="FLG Consultants" className="h-10 w-auto object-contain rounded bg-white p-1" />) as unknown as string}
+      logo={(<img src="https://storage.googleapis.com/webild/users/user_3Hlg2AmCmzM64T3pulW3YEHohEd/uploaded-1786448801800-48twuy5r.jpg" alt="FLG Consultants" className="h-16 md:h-20 w-auto object-contain rounded bg-white p-1.5 shadow-sm" />) as unknown as string}
       ctaButton={{
         text: "Book Consultation",
         href: "#contact",
