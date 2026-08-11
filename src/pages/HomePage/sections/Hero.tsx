@@ -10,39 +10,20 @@ export default function HeroSection(): React.JSX.Element {
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
               <HeroBillboardCarousel
-          tag="Strategic Fractional CFO Services"
-          title="Elevate Your Financial Performance"
-          description="Navigate complex fiscal landscapes with seasoned executive guidance. We provide data-driven CFO strategies tailored to high-growth businesses and scaling enterprises."
-          primaryButton={{
+        tag="Strategic Fractional CFO Services"
+        title="Elevate Your Financial Performance"
+        description="Navigate complex fiscal landscapes with seasoned executive guidance. We provide data-driven CFO strategies tailored to high-growth businesses and scaling enterprises."
+        primaryButton={{
             text: "Schedule Consultation",
             href: "#contact",
           }}
-          secondaryButton={{
+        secondaryButton={{
             text: "Our Services",
             href: "#services",
           }}
-          items={[
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/wall-surface-texture_23-2148862468.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-adult-male-holding-tablet_23-2148673417.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/businessman-doing-phone-call-looking-charts_23-2148017122.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/forex-trade-graph-chart-concept_53876-125167.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/businessman-with-statistic-documents_1098-289.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/software-pc-screen-used-analyzing-cryptocurrency-investment-purchases_482257-118898.jpg",
-            },
-          ]}
-          textAnimation="fade-blur"
-        />
+        items={[{"imageSrc":"http://img.b2bpic.net/free-photo/wall-surface-texture_23-2148862468.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/business-growth-economy-with-arrow-polls_23-2148445501.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/forex-trade-graph-chart-concept_53876-125167.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/software-pc-screen-used-analyzing-cryptocurrency-investment-purchases_482257-118898.jpg"}]}
+        textAnimation="fade-blur"
+      />
         </SectionErrorBoundary>
       </div>
   );
