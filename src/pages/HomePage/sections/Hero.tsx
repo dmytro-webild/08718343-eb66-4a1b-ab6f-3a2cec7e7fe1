@@ -10,9 +10,9 @@ export default function HeroSection(): React.JSX.Element {
     <div id="hero" data-section="hero">
         <SectionErrorBoundary name="hero">
               <HeroBillboardCarousel
-        tag="Strategic Fractional CFO Services"
-        title="Elevate Your Financial Performance"
-        description="Navigate complex fiscal landscapes with seasoned executive guidance. We provide data-driven CFO strategies tailored to high-growth businesses and scaling enterprises."
+        tag="Commercial Finance & Growth Advisory"
+        title="Strategic Commercial Finance & Growth Leadership"
+        description="Drive profitable growth, capital structuring, and commercial dealmaking. High-impact financial engineering, debt & equity financing, and M&A strategy for scaling businesses."
         primaryButton={{
             text: "Schedule Consultation",
             href: "#contact",
