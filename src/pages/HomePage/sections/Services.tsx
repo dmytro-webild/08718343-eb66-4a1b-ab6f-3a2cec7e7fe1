@@ -35,9 +35,9 @@ export default function ServicesSection(): React.JSX.Element {
               imageSrc: "http://img.b2bpic.net/free-photo/business-manager-thinking-ideas-increase-company-profits-while-looking-charts-screens_482257-136320.jpg",
             },
             {
-              tag: "Scaling",
-              title: "Capital Raising Strategy",
-              description: "Preparing your business for venture capital or debt financing rounds.",
+              tag: "Insights",
+              title: "Data Analytics",
+              description: "Translating complex financial data into actionable business strategy and growth insights.",
               primaryButton: {
                 text: "Learn More",
                 href: "#",
